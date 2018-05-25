@@ -273,25 +273,25 @@
   </tr>
   <tr>
     <td class="tg-yw4l">34</td>
+    <td class="tg-yw4l">王凯凯</td>
     <td class="tg-yw4l">最小权限</td>
     <td class="tg-yw4l">Least privilege</td>
-    <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
   <tr>
     <td class="tg-yw4l">35</td>
+    <td class="tg-yw4l">王凯凯</td>
+    <td class="tg-yw4l">审计记录</td>
+    <td class="tg-yw4l">Audit trail</td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Audit log? audit record?</td>
   </tr>
   <tr>
     <td class="tg-yw4l">36</td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">王凯凯</td>
+    <td class="tg-yw4l">两种或两种以上组合的鉴别技术</td>
+    <td class="tg-yw4l">Multifactor Authentication </td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
