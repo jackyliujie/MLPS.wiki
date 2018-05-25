@@ -265,16 +265,16 @@
   </tr>
   <tr>
     <td class="tg-yw4l">33</td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">王凯凯</td>
+    <td class="tg-yw4l">访问控制</td>
+    <td class="tg-yw4l">Access Control</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
   <tr>
     <td class="tg-yw4l">34</td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">最小权限</td>
+    <td class="tg-yw4l">Least privilege</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
