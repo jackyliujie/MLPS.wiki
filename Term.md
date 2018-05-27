@@ -11,8 +11,8 @@
     <td class="tg-yw4l">1</td>
     <td class="tg-yw4l">刘洁</td>
     <td class="tg-yw4l">等级保护</td>
-    <td class="tg-yw4l">Classfied Cybersecurity Protection Schema | Multi-Level Protection Schema</td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Classfied Cybersecurity Protection Schema </td>
+    <td class="tg-yw4l">Multi-Level Protection Schema</td>
     <td class="tg-yw4l"></td>
   </tr>
   <tr>
@@ -67,17 +67,17 @@
     <td class="tg-yw4l">8</td>
     <td class="tg-yw4l">吴宇翔</td>
     <td class="tg-yw4l">机房防盗报警系统</td>
-    <td class="tg-yw4l">Sever Room Anti-Alarm System | | Sever Room Anti-theft Alarm System</td>
+    <td class="tg-yw4l">Sever Room Anti-Alarm System </td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Sever Room Anti-theft Alarm System</td>
   </tr>
   <tr>
     <td class="tg-yw4l">9</td>
     <td class="tg-yw4l">吴宇翔</td>
     <td class="tg-yw4l">视频监控系统</td>
-    <td class="tg-yw4l">Video Surveillance Systems | | Video Monitor Systems</td>
+    <td class="tg-yw4l">Video Surveillance Systems </td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Video Monitor Systems</td>
   </tr>
   <tr>
     <td class="tg-yw4l">10</td>
@@ -115,9 +115,9 @@
     <td class="tg-yw4l">14</td>
     <td class="tg-yw4l">吴宇翔</td>
     <td class="tg-yw4l">火灾自动消防系统</td>
-    <td class="tg-yw4l">Fire auto extinguish system | |Automatic Fire extinguish system</td>
+    <td class="tg-yw4l">Fire auto extinguish system</td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">Automatic Fire extinguish system</td>
   </tr>
   <tr>
     <td class="tg-yw4l">15</td>
