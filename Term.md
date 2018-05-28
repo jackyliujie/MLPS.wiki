@@ -322,13 +322,13 @@
  <tr>
     <td class="tg-yw4l">39</td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">岗位、职责</td>
+    <td class="tg-yw4l">role, responsibility</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
 <tr>
-    <td class="tg-yw4l">39</td>
+    <td class="tg-yw4l">40</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
