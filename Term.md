@@ -297,8 +297,8 @@
   </tr>
   <tr>
     <td class="tg-yw4l">37</td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">制度</td>
+    <td class="tg-yw4l">Policy</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
