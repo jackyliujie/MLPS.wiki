@@ -330,8 +330,8 @@
 <tr>
     <td class="tg-yw4l">40</td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">安全工作</td>
+    <td class="tg-yw4l">security management</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
