@@ -327,7 +327,7 @@
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
-<tr>
+  <tr>
     <td class="tg-yw4l">40</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l">安全工作</td>
@@ -335,23 +335,101 @@
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
-<tr>
-    <td class="tg-yw4l">39</td>
+  <tr>
+    <td class="tg-yw4l">41</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">机制建设</td>
+    <td class="tg-yw4l">mechanism construction</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">42</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">通报预警</td>
+    <td class="tg-yw4l">alert notifications</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">notify and pre-warning</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">43</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">应急处置</td>
+    <td class="tg-yw4l">emergency disposal</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">emergency operations</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">44</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">态势感知</td>
+    <td class="tg-yw4l">situational awareness</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">45</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">监督检查</td>
+    <td class="tg-yw4l">supervisory review</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">monitoring and inspection</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">46</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
-
-<tr>
-    <td class="tg-yw4l">39</td>
+  <tr>
+    <td class="tg-yw4l">47</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
-
+  <tr>
+    <td class="tg-yw4l">48</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">49</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">50</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">51</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">52</td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l"></td>
+  </tr>
 
 </table>
