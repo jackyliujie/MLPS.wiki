@@ -386,9 +386,9 @@
   <tr>
     <td class="tg-yw4l">48</td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">管理要求</td>
+    <td class="tg-yw4l">Management Requirement</td>
+    <td class="tg-yw4l">Security Governance</td>
     <td class="tg-yw4l"></td>
   </tr>
   <tr>
