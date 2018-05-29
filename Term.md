@@ -311,15 +311,7 @@
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
- <tr>
-    <td class="tg-yw4l">38</td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l">应该</td>
-    <td class="tg-yw4l">shall,should</td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-  </tr>
- <tr>
+  <tr>
     <td class="tg-yw4l">39</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l">岗位、职责</td>
