@@ -370,16 +370,16 @@
   <tr>
     <td class="tg-yw4l">46</td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">等级测评</td>
+    <td class="tg-yw4l">level assessment</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
   <tr>
     <td class="tg-yw4l">47</td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">安全整改</td>
+    <td class="tg-yw4l">security corrective actions</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
