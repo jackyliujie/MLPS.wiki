@@ -394,8 +394,8 @@
   <tr>
     <td class="tg-yw4l">49</td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">基本配置信息</td>
+    <td class="tg-yw4l">Baseline configuration</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
