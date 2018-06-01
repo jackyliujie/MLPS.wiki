@@ -402,8 +402,8 @@
   <tr>
     <td class="tg-yw4l">50</td>
     <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
-    <td class="tg-yw4l"></td>
+    <td class="tg-yw4l">应急保障</td>
+    <td class="tg-yw4l">contingency plan</td>
     <td class="tg-yw4l"></td>
     <td class="tg-yw4l"></td>
   </tr>
